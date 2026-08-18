@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clarify PRD UX/UI"
+  short_description: "Turn PRDs into implementable UX/UI specs"
+  default_prompt: "Use $clarify-prd-ux-ui to turn this PRD into iterative UX/UI clarification questions and an implementable frontend specification."
